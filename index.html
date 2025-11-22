@@ -1,0 +1,100 @@
+<html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+   <link rel="stylesheet" href="all.min.css">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="fontawesome-free-7.0.1-web/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   
+
+
+<div id="sideMenu"
+class="bg-black position-fixed top-0 start-0 vh-100 d-flex flex-column justify-content-between"
+style="width: 250px; left: -250px; transition: 0.5s; padding-top: 60px;"> 
+    <ul class="mt-4 list-unstyled ps-3">
+        <li class="mb-3"><a id="searchBtn" class="text-white fs-5 text-decoration-none" href="#">Search</a></li>
+        <li onclick="getCategories()" class="mb-3"><a id="categoriesBtn" class="text-white fs-5 text-decoration-none" href="#">Categories</a></li>
+        <li onclick="getAreas()" class="mb-3"><a id="areaBtn" class="text-white fs-5 text-decoration-none" href="#">Area</a></li>
+        <li onclick="getIngredients()" class="mb-3"><a id="ingredientsBtn" class="text-white fs-5 text-decoration-none" href="#">Ingredients</a></li>
+        <li class="mb-3"><a id="contactBtn" class="text-white fs-5 text-decoration-none" href="#">Contact Us</a></li>
+
+      <div class="text-center or text-white">
+      <div class="d-flex">
+        <a href=""><i class="fab fa-facebook-f"></i></a>
+       <a href=""><i class="fab fa-twitter"></i></a>
+      </div>
+        <p class="pt-2">Copyright A© 2019 All rights Reserved</p>
+    </ul>
+</div>
+<button id="toggleMenu" class="btn btn-dark position-fixed top-0 start-0 mt-3 ms-3" style = "z-index:999">
+    ☰
+</button>
+
+<div id="content" class="container py-5">
+</div>
+<div id="searchInputs" style="display: none;">
+
+
+<input oninput="searchByName()" type="text" placeholder="Search By Name ...." id="SearchInput" class="form-control bg-transparent">
+
+<input oninput="searchByLetter()" type="text" maxlength="1" placeholder="Search By first letter ...." id="SearchInputLetter" class="form-control bg-transparent">>
+</div>
+<div id="rowData" class="row"></div>
+<div class="container" id="mealDetails" style="display:none;"></div>
+
+
+<div id="contact" style="display: none;">
+<div class="container py-5 shadow-lg mt-5">
+    <div class="crud-body my-4 p-4">
+
+        <div class="mb-3">
+            <input type="text" class="form-control bg-transparent" id="UserName" placeholder="Enter your Name">
+            <p class="alert alert-danger p-2 mt-2 d-none">Name must be 3-15 letters</p>
+        </div>
+
+        <div class="mb-3">
+            <input type="email" class="form-control bg-transparent" id="UserEmail" placeholder="Enter your Email">
+            <p class="alert alert-danger p-2 mt-2 d-none">Invalid Email</p>
+        </div>
+
+        <div class="mb-3">
+            <input type="text" class="form-control bg-transparent" id="UserPhone" placeholder="Enter your Phone">
+            <p class="alert alert-danger p-2 mt-2 d-none">Invalid number</p>
+        </div>
+
+        <div class="mb-3">
+            <input type="number" class="form-control bg-transparent" id="UserAge" placeholder="Enter your Age">
+            <p class="alert alert-danger p-2 mt-2 d-none">Age must be 10-80</p>
+        </div>
+
+        <div class="mb-3 position-relative">
+            <input type="password" class="form-control bg-transparent" id="UserPass" placeholder="Enter your Password">
+            <span class="toggle-pass position-absolute end-0 top-50 translate-middle-y me-3" style="cursor:pointer;">👁</span>
+            <p class="alert alert-danger p-2 mt-2 d-none">At least 8 chars, include numbers & letters</p>
+        </div>
+
+        <div class="mb-3 position-relative">
+            <input type="password" class="form-control bg-transparent" id="UserRePass" placeholder="Re-enter Password">
+            <span class="toggle-repass position-absolute end-0 top-50 translate-middle-y me-3" style="cursor:pointer;">👁</span>
+            <p class="alert alert-danger p-2 mt-2 d-none"> enter RePassword</p>
+        </div>
+
+        <button id="SiginBtn" type="button" class="btn btn-sum w-100 mt-3" disabled>Submit</button>
+
+    </div>
+</div>
+</div>
+
+
+  <script src="main.js"></script>
+  <script src="bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
